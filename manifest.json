@@ -1,0 +1,15 @@
+{
+  "name": "Configurateur RATIONAL \u2014 Implantation Cuisine",
+  "short_name": "RATIONAL Plan",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#005eb8",
+  "icons": [
+    {
+      "src": "./Rational_Logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

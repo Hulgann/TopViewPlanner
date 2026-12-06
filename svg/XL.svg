@@ -1,0 +1,112 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:lc="https://librecad.org" xmlns:xlink="http://www.w3.org/1999/xlink" width="1365mm" height="924.43583379mm" viewBox="0 0 1365 924.43583379">
+    <g lc:layername="0" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+    <g lc:layername="200_RATIONAL_iVario" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1">
+        <path d="M1178.68653713,920.67585175 A978.87625638,978.87625638 0 0,0 1351.33210495,920.56814972 "/>
+        <path d="M1186.98953038,893.27953203 A950.87625638,950.87625638 0 0,0 1343.01806772,893.18029196 "/>
+        <path d="M1182.39699063,888.35989916 A5,5 0 0,0 1186.98953038,893.27953203 "/>
+        <path d="M1343.01806772,893.18029196 A5,5 0 0,0 1347.60426853,888.26118092 "/>
+        <path d="M1165,905.73346856 A15,15 0 0,0 1178.68653713,920.67585175 "/>
+        <path d="M1351.33210495,920.56814972 A15,15 0 0,0 1365,905.62741692 "/>
+        <line x1="1165" y1="905.73346856" x2="1165" y2="35.43583379"/>
+        <line x1="1145" y1="830.43583379" x2="1145" y2="715.43583379"/>
+        <line x1="1115" y1="863.43583379" x2="1115" y2="30.43583379"/>
+        <path d="M1110,868.43583379 A5,5 0 0,0 1115,863.43583379 "/>
+        <path d="M1170,30.43583379 A5,5 0 0,0 1165,35.43583379 "/>
+        <line x1="1365" y1="30.43583379" x2="1365" y2="905.62741692"/>
+        <line x1="1177.56458891" y1="509.49960411" x2="1182.39699063" y2="888.35989916"/>
+        <line x1="1182.56418223" y1="504.43583379" x2="1347.43581777" y2="504.43583379"/>
+        <path d="M1182.56418223,504.43583379 A5,5 0 0,0 1177.56458891,509.49960411 "/>
+        <line x1="1352.43541109" y1="509.49960411" x2="1347.60426853" y2="888.26118092"/>
+        <path d="M1352.43541109,509.49960411 A5,5 0 0,0 1347.43581777,504.43583379 "/>
+        <circle cx="1265" cy="829.43583379" r="15"/>
+        <circle cx="1265" cy="826.43583379" r="23"/>
+        <circle cx="1265" cy="823.43583379" r="28"/>
+        <circle cx="1265" cy="820.43583379" r="33"/>
+        <line x1="1145" y1="730.43583379" x2="1115" y2="730.43583379"/>
+        <line x1="1165" y1="715.43583379" x2="1145" y2="715.43583379"/>
+        <line x1="1145" y1="815.43583379" x2="1115" y2="815.43583379"/>
+        <line x1="1165" y1="830.43583379" x2="1145" y2="830.43583379"/>
+        <line x1="1165" y1="580.43583379" x2="1115" y2="580.43583379"/>
+        <line x1="1165" y1="125.43583379" x2="1115" y2="125.43583379"/>
+        <line x1="0" y1="30.43583379" x2="0" y2="826.43583379"/>
+        <path d="M0,826.43583379 A42,42 0 0,0 42,868.43583379 "/>
+        <line x1="1365" y1="30.43583379" x2="0" y2="30.43583379"/>
+        <line x1="1110" y1="868.43583379" x2="42" y2="868.43583379"/>
+        <line x1="697.5" y1="875.43583379" x2="417.5" y2="875.43583379"/>
+        <line x1="417.5" y1="868.43583379" x2="417.5" y2="875.43583379"/>
+        <line x1="697.5" y1="868.43583379" x2="697.5" y2="875.43583379"/>
+        <line x1="28.5" y1="80.43583379" x2="103.5" y2="80.43583379"/>
+        <line x1="66" y1="42.93583379" x2="66" y2="117.93583379"/>
+        <circle cx="66" cy="80.43583379" r="32.5"/>
+        <circle cx="66" cy="80.43583379" r="31.5"/>
+        <line x1="1227.5" y1="80.43583379" x2="1302.5" y2="80.43583379"/>
+        <line x1="1265" y1="42.93583379" x2="1265" y2="117.93583379"/>
+        <circle cx="1265" cy="80.43583379" r="32.5"/>
+        <circle cx="1265" cy="80.43583379" r="31.5"/>
+        <line x1="28.5" y1="730.43583379" x2="103.5" y2="730.43583379"/>
+        <line x1="66" y1="692.93583379" x2="66" y2="767.93583379"/>
+        <circle cx="66" cy="730.43583379" r="32.5"/>
+        <circle cx="66" cy="730.43583379" r="31.5"/>
+        <line x1="1227.5" y1="730.43583379" x2="1302.5" y2="730.43583379"/>
+        <line x1="1265" y1="692.93583379" x2="1265" y2="767.93583379"/>
+        <circle cx="1265" cy="730.43583379" r="32.5"/>
+        <circle cx="1265" cy="730.43583379" r="31.5"/>
+    </g>
+    <g lc:layername="204_RATIONAL_Detail_Detail_D?tail" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1">
+        <g lc:blockname="Strom_Electricity_Electricit?">
+            <g lc:layername="0" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1">
+                <line x1="1120" y1="68.86996805" x2="1120" y2="8.86996805"/>
+                <path d="M1113.7881284,63.22968783 L1127.57406789,52.05357683 L1117.83394221,50.98652887 L1135.08880146,26.94665599 L1113.02402298,33.05339745 L1124.95291992,13.58601369 L1113.263174,13.58601369 L1103.8836487,41.67243034 L1126.64752491,31.25173723 L1116.13451411,51.48925586 L1109.56422169,49.54581577 L1113.7881284,63.22968783 Z "/>
+                <line x1="1150" y1="30.43583379" x2="1090" y2="30.43583379"/>
+            </g>
+            <g lc:layername="200_RATIONAL_iVario" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+            <g lc:layername="204_RATIONAL_Detail_Detail_D?tail" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+            <g lc:layername="206_RATIONAL_T?r_Door_Porte" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+        </g>
+        <g lc:blockname="Kaltwasser_Coldwater_EauFroide">
+            <g lc:layername="0" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1">
+                <line x1="1165" y1="60.43583379" x2="1165" y2="0.43583379"/>
+                <circle cx="1164.99997012" cy="30.43583942" r="18"/>
+                <line x1="1195" y1="30.43583379" x2="1135" y2="30.43583379"/>
+            </g>
+            <g lc:layername="200_RATIONAL_iVario" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+            <g lc:layername="204_RATIONAL_Detail_Detail_D?tail" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+            <g lc:layername="206_RATIONAL_T?r_Door_Porte" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+        </g>
+        <g lc:blockname="Ethernet">
+            <g lc:layername="0" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1">
+                <line x1="1079.82084233" y1="60.43583942" x2="1079.82084233" y2="0.43583942"/>
+                <line x1="1109.82084233" y1="30.43583942" x2="1049.82084233" y2="30.43583942"/>
+                <path d="M1062.32084233,20.43583942 L1097.32084233,20.43583942 L1097.32084233,40.43583942 L1062.32084233,40.43583942 L1062.32084233,20.43583942 "/>
+            </g>
+            <g lc:layername="200_RATIONAL_iVario" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+            <g lc:layername="204_RATIONAL_Detail_Detail_D?tail" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+            <g lc:layername="206_RATIONAL_T?r_Door_Porte" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+        </g>
+        <g lc:blockname="Abwasser_Drain_EauxUs?es">
+            <g lc:layername="0" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1">
+                <line x1="750" y1="60" x2="750" y2="0"/>
+                <circle cx="749.99999323" cy="30.43586051" r="18"/>
+                <line x1="780" y1="30.43583379" x2="720" y2="30.43583379"/>
+            </g>
+            <g lc:layername="200_RATIONAL_iVario" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+            <g lc:layername="204_RATIONAL_Detail_Detail_D?tail" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+            <g lc:layername="206_RATIONAL_T?r_Door_Porte" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+        </g>
+    </g>
+    <g lc:layername="206_RATIONAL_T?r_Door_Porte" lc:is_locked="false" lc:is_construction="false" fill="none" stroke="black" stroke-width="1"/>
+
+  <g data-sample-watermark="true" pointer-events="none">
+    <text x="682.5" y="462.217916895"
+      text-anchor="middle"
+      dominant-baseline="central"
+      transform="rotate(-25 682.5 462.217916895)"
+      fill="#64748b"
+      fill-opacity="0.15"
+      font-family="Arial, Helvetica, sans-serif"
+      font-size="129.4"
+      font-weight="700"
+      letter-spacing="23.3">SAMPLE</text>
+  </g>
+</svg>
