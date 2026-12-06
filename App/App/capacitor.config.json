@@ -1,0 +1,9 @@
+{
+	"appId": "com.rational.topviewplanner",
+	"appName": "TopViewPlanner",
+	"webDir": "dist",
+	"packageClassList": [
+		"FilesystemPlugin",
+		"SharePlugin"
+	]
+}
